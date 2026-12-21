@@ -3,18 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ABC Cinema - Contact &amp; Inquiries</title>
+    <title>ACT Cinema - Contact &amp; Inquiries</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap">
+    <link rel="stylesheet" href="contact.css">
 </head>
 <body>
 
     <header>
         <nav>
+            <a class="logo" href="../index.html">ACT Cinema</a>
             <ul>
                 <li><a href="../index.html">Home</a></li>
                 <li><a href="schedule.html">Movie Schedule</a></li>
                 <li><a href="contact.html">Contact &amp; Inquiries</a></li>
             </ul>
-        </nav><hr>
+        </nav>
     </header>
 
     <main>
@@ -24,7 +27,7 @@
             <h2>Location &amp; Operating Hours</h2>
             <p>We are ready to assist you with inquiries regarding showtimes, group reservations, lost and found, or private theater rentals.</p>
             <p>
-                <img src="../images/cinema.jpg" alt="Auditorium and seating inside ABC Cinema" width="480">
+                <img src="../images/cinema.jpg" alt="Auditorium and seating inside ACT Cinema" width="480">
             </p>
             <p><strong>Address:</strong> 4 kilo, behind Abrhot.</p>
             <p><strong>Box Office Hours</strong></p>
@@ -32,14 +35,14 @@
                 <li>Monday &ndash; Thursday: 11:00 AM &ndash; 10:30 PM</li>
                 <li>Friday &ndash; Sunday: 10:00 AM &ndash; 11:45 PM</li>
             </ul>
-            <p><strong>Direct Telephone:</strong> <a href="tel:+251912345678">+251 912 345 678</a> </p>
-            <p><strong>Email:</strong> <a href="mailto:info@abccinema.com">info@abccinema.com</a></p>
+            <p><strong>Direct Telephone:</strong> <a href="tel:+251912345678">+251 912 345 678</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info@actcinema.com">info@actcinema.com</a></p>
         </section>
 
         <section>
             <h2>Send Us an Inquiry</h2>
             <p>Please complete the form below for ticket inquiries, group bookings, or feedback. Fields marked with an asterisk (*) are required.</p>
-            
+
             <form action="contact.html" method="get">
                 <p>
                     <label for="fullname">Full Name *</label><br>
@@ -67,9 +70,8 @@
                 </p>
 
                 <p>
-                    <label for="movie-choice">movie</label><br>
+                    <label for="movie-choice">Movie</label><br>
                     <select id="movie-choice" name="movie-choice">
-                        
                         <option value="cosmic-voyage">The Cosmic Voyage</option>
                         <option value="shadows-past">Shadows of the Past</option>
                         <option value="kingdom-legends">Kingdom of Legends</option>
@@ -84,20 +86,20 @@
 
                 <p>
                     <label for="message">Message / Details</label><br>
-                    <textarea id="message" name="message" rows="5" cols="40" ></textarea>
+                    <textarea id="message" name="message" rows="5" cols="40"></textarea>
                 </p>
 
                 <p>
-                    <input type="submit" value="Submit Inquiry">
-                    <input type="reset" value="Clear Form">
+                    <input class="btn" type="submit" value="Submit Inquiry">
+                    <input class="btn-secondary" type="reset" value="Clear Form">
                 </p>
             </form>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2026 ABC Cinema. All rights reserved.</p>
-        <p>Email us at: <a href="mailto:info@abccinema.com">info@abccinema.com</a></p>
+        <p>&copy; 2026 ACT Cinema. All rights reserved.</p>
+        <p>Email us at: <a href="mailto:info@actcinema.com">info@actcinema.com</a></p>
     </footer>
 
 </body>
